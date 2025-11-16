@@ -1,0 +1,26 @@
+[
+  {
+    "item": "Milk 1L",
+    "platform": "Blinkit",
+    "price": 58,
+    "availability": "in stock",
+    "delivery_time": 10,
+    "rating": 4.1
+  },
+  {
+    "item": "Milk 1L",
+    "platform": "Zepto",
+    "price": 55,
+    "availability": "in stock",
+    "delivery_time": 8,
+    "rating": 4.3
+  },
+  {
+    "item": "Milk 1L",
+    "platform": "Swiggy Instamart",
+    "price": 60,
+    "availability": "out of stock",
+    "delivery_time": 15,
+    "rating": 4.0
+  }
+]

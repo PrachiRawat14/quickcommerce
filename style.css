@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1117;
+  color: white;
+}
+
+.navbar {
+  padding: 20px;
+  background: #161b22;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 600;
+  color: #58a6ff;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  background: #0d1117;
+}
+
+.search-box {
+  width: 50%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+}
+
+.button {
+  margin-left: 10px;
+  padding: 12px 20px;
+  background: #238636;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  padding: 20px;
+  background: #161b22;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background: #1f242d;
+}
+
+.analytics {
+  margin: 40px;
+  padding: 30px;
+  background: #161b22;
+  border-radius: 15px;
+}
